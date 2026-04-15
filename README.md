@@ -14,10 +14,10 @@ Building things with Rails, Go, Rust, and TypeScript.
 
 ### Interest
 
-- Blockchain / Ethereum / Solidity
-- AI Agents
 - Developer Tooling
+- AI Agents
 - Terminal UI
+- Blockchain / Ethereum / Solidity
 
 ### Links
 
