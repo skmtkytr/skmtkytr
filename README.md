@@ -5,6 +5,7 @@ Building things with Rails, Go, Rust, and TypeScript.
 
 ### Works
 
+- [qrtransfer](https://skmtkytr.github.io/qrtransfer/) — Data transfer over animated QR codes, runs entirely in the browser (Rust / WASM)
 - [stor](https://github.com/skmtkytr/stor) — zero-dependency BitTorrent client with Web UI (Go)
 - [agentic](https://github.com/skmtkytr/agentic) — multi-agent workflow engine with Temporal.io + Claude SDK (TypeScript)
 - [starplayer](https://github.com/skmtkytr/starplayer) — cross-platform media library manager (Rust / Tauri)
